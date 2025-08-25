@@ -1,0 +1,9 @@
+Lenker til musikkfilene for å få tak i lisens
+----------------------------------------------
+
+boss: https://opengameart.org/content/colossal-boss-battle-theme 
+gameOver: https://opengameart.org/content/medieval-defeat-theme 
+levels: https://opengameart.org/content/cave-01 
+menu: https://opengameart.org/content/open-the-gate 
+settings: https://opengameart.org/content/menu-music 
+victory: https://opengameart.org/content/cant-stop-winning-rpg-orchestral-essentials-battle-victory-music 
