@@ -1,7 +1,6 @@
-# INF112 Project – *Unknown*
+# INF112 Project – Gerald the Wizard
 
 * Team: *Rosa Enhjørninger* (Gruppe 8): *Lilly Thi Bui, Emma Wergedahl, Marius Marthinsen, Othilie Rugaard Langholm, Tamara, Szekszardi*
-* Trello: https://trello.com/b/CDzq0wg3/rosa-enhj%C3%B8rninger
 
 ## Om spillet
 The Wizard, Gerald, was about to make a mixture from an ancient book in his collection.
